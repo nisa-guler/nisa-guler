@@ -3,7 +3,7 @@
 İnönü Üniversitesi Yazılım Mühendisliği 2. sınıf öğrencisiyim ve frontend geliştirme öğreniyorum. HTML, CSS ve JavaScript ile başladım, şu anda React ve Redux ile projeler geliştiriyorum. Bir yandan da Python ile projeler yapıyorum.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logoColor=white)](https://www.linkedin.com/in/nisa-g%C3%BCler-2040a3377/)
-[![E-posta](https://img.shields.io/badge/E--posta-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:nisaguler.eng@gmail.com)
+[![E-posta](https://img.shields.io/badge/E--posta-EA4335?logo=gmail&logoColor=white&style=flat)](mailto:nisaguler.eng@gmail.com)
 
 ## Şu anda
 
@@ -18,7 +18,7 @@ Kullanımı kolay, her ekranda düzgün çalışan web uygulamaları geliştiren
 ## Kullandığım teknolojiler
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logoColor=white&style=flat)
 ![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat&logo=sass&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
